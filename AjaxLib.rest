@@ -8,19 +8,11 @@ data = data that you wish to send to the server. It has the following format
 name=nickname&address=home etc.
 call is equal to a callback. A method that is called when the response comes from the server.
 
-Example of use. Provided is a test package where a apache server running php is used. But it should work on any server usin any
+Example of use. Provided is a test package where a apache server running php is used. But it should work on any server using any
 webbserver programming language.
+![howto](https://user-images.githubusercontent.com/20945309/205503758-eb124a6b-8cc2-48b1-9f93-6be1e9fb4e95.png)
 
-<script src="ajaxlib.js"></script>
-<script>
-			function getInfo()
-                        {
-                         sendData('info','getinfo.php','',displayInfo);
-                        }
 
-                        function displayInfo(id,response)
-                        {
-                         document.getElementById(id).innerHTML=response.responseText;
-                        }
-</script>
+
+
 
